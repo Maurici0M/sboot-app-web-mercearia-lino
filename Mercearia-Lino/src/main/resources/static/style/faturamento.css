@@ -78,14 +78,11 @@ body {
                 display: flex;
                 justify-content: end;
             }
-
-
         }
     }
 }
 
-
-/* Pesquisa de faturamento por período */
+/* Pesquisa de faturamento por periodo */
 body .aplication .container-content .search-form.periodo-form {
     width: 100%;
     max-width: 740px;
@@ -93,14 +90,14 @@ body .aplication .container-content .search-form.periodo-form {
     white-space: normal;
 }
 
-/* Organização dos campos de data */
+/* Organizacao dos campos de data */
 .periodo-form .campo-data {
     display: flex;
     flex-direction: column;
     gap: 5px;
 }
 
-/* Aparência dos campos */
+/* Aparencia dos campos */
 body .aplication .container-content .search-form.periodo-form input[type="date"] {
     width: 180px;
     margin-left: 0;
@@ -108,4 +105,40 @@ body .aplication .container-content .search-form.periodo-form input[type="date"]
     border: 1px solid #ccc;
     border-radius: 6px;
     background: white;
+}
+
+/* NOVO SUBTOTAL ABAIXO DA TABELA */
+
+.subtotal-box {
+    width: 100%;
+    margin-top: 16px;
+}
+
+/* Faixa azul */
+.subtotal-titulo {
+    background-color: #428be3;
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-radius: 6px 6px 0 0;
+}
+
+/* Caixa cinza do valor */
+.subtotal-valor-box {
+    background-color: #f1f1f1;
+    color: #1f1f1f;
+    padding: 18px 24px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    border-radius: 0 0 6px 6px;
+}
+
+/* Valor do subtotal */
+.subtotal-valor-box span {
+    font-size: 2rem;
+    font-weight: 500;
 }
